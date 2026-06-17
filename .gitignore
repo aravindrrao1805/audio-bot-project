@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+.venv/
+.venv-1/
+venv-1/
+env/
+
+# Temp audio files generated at runtime
+temp_input.wav
+ai_response.mp3
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
